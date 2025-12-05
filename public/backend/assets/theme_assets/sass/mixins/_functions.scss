@@ -1,0 +1,8 @@
+@use "sass:math";
+
+@function remy($value, $base: 15px) {
+  @return math.div($value, $base) * 1rem;
+}
+@function lh($font-size, $line-height) {
+  @return math.div($line-height, $font-size);
+}

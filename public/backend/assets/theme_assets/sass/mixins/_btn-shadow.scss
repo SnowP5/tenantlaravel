@@ -1,0 +1,19 @@
+@use "sass:color";
+@import "../../../vendor_assets/css/bootstrap/config.bs";
+
+@each  $key, $color in ($theme-colors) {
+  .btn-shadow-#{$key} {
+    -webkit-box-shadow: 0 10px 15px color.scale($color, $alpha: -80%);
+    -moz-box-shadow: 0 10px 15px color.scale($color, $alpha: -80%);
+    box-shadow: 0 10px 15px color.scale($color, $alpha: -80%);
+  }
+}
+
+//border opacity
+@each  $key, $color in ($theme-colors) {
+  .outline-lg-#{$key} {
+    border: 2px solid $color;
+    background: none;
+    color: $color;
+  }
+}

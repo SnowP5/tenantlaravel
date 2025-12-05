@@ -1,0 +1,111 @@
+// Switch Css
+
+.form-switch{
+    .form-check-input{
+        &:focus~.form-check-label{
+            &:before{
+                box-shadow: none;
+            }
+        }
+        &:focus:not(:checked)~.form-check-label{
+            &:before{
+                border-color: transparent;
+                background-color: #E3E6EF;
+            }
+        }
+        .form-check-input:checked~.form-check-label::before{
+            @extend .bg-primary !optional;
+            border-color: $primary;
+        }
+    }
+    .form-check-label{
+        &:before{
+            background-color: #E3E6EF;
+            border: transparent;
+            box-shadow: none;
+        }
+        &:after{
+            top: calc(0.0425rem + 4px);
+            left: calc(-3rem + 4px);
+            background-color: white;
+        }
+    }
+}
+
+
+// Switch Size
+.form-switch{
+    &.switch-md{
+        .form-check-input:checked ~ .form-check-label::after{
+            transform: translateX(.85rem);
+        }
+        .form-check-label{
+            &:before{
+                width: 2.188rem;
+                height: 1.25rem;
+            }
+            &:after{
+                top: calc(0.0425rem + 3px);
+                width: calc(1.25rem - 6px);
+                height: calc(1.25rem - 6px);
+            }
+        }
+    }
+    &.switch-sm{
+        .form-check-input:checked ~ .form-check-label::after{
+            transform: translateX(.88rem);
+        }
+        .form-check-label{
+            &:before{
+                width: 1.875rem;
+                height: .938rem;
+            }
+            &:after{
+                top: calc(0.041rem + 2.9px);
+                left: calc(-3rem + 3px);
+                width: calc(1.125rem - 8px);
+                height: calc(1.125rem - 8px);
+            }
+        }
+    }
+}
+
+// Switch Color
+.form-switch{
+    &.switch-primary{
+        .form-check-input:checked{
+            background-color: $primary;
+            border-color: $primary;
+        }
+    }
+    &.switch-info {
+        .form-check-input:checked{
+            background-color: $info;
+            border-color: $info;
+        }
+    }
+    &.switch-secondary{
+        .form-check-input:checked{
+            background-color: $secondary;
+            border-color: $secondary;
+        }
+    }
+    &.switch-success{
+        .form-check-input:checked{
+            background-color: $success;
+            border-color: $success;
+        }
+    }
+    &.switch-warning{
+        .form-check-input:checked{
+            background-color: $warning;
+            border-color: $warning;
+        }
+    }
+    &.switch-danger{
+        .form-check-input:checked{
+            background-color: $danger;
+            border-color: $danger;
+        }
+    }
+}
